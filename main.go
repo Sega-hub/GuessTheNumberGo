@@ -113,8 +113,10 @@ func gameLogic(attempts, rnd int, scanner *bufio.Scanner) {
 
 				if num > rnd {
 					color.Yellow("Секретное число меньше👇. Попытка %d из %d \n", i+1, attempts)
+					color.Magenta("Введенные числа: %v", memory)
 				} else {
 					color.Yellow("Секретное число больше👆. Попытка %d из %d \n", i+1, attempts)
+					color.Magenta("Введенные числа: %v", memory)
 				}
 			}
 
