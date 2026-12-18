@@ -35,13 +35,12 @@ go mod download
 Запустить программу:
 
 ```
-go run first_task.go
+go run main.go
 ```
 
 ## Структура проекта
 
 ```
-guess-the-number/
 ├── main.go       # Основной код программы
 ├── go.mod        # Описание модуля и зависимостей
 ├── go.sum        # Контрольные суммы зависимостей
@@ -53,7 +52,7 @@ guess-the-number/
 
 ```powershell
 
-D:\RollToGo>go run first_task.go
+D:\RollToGo>go run main.go
 Привет, для началы игры Угадай число - выбери уровень сложности
 Введи нужную цифру для выбора
 1 - Легко
